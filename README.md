@@ -7,7 +7,7 @@ Autor: Kajetan Mieloch
 
 ## Laby
 
-- [ ] [Lab01](Lab01/Lab01_Srodowisko_tensory_gradient.ipynb) - Środowisko, tensory i gradient (TF i PyTorch)
+- [x] [Lab01](Lab01/Lab01_Srodowisko_tensory_gradient.ipynb) - Środowisko, tensory i gradient (TF i PyTorch)
 - [ ] [Lab02](Lab02/Lab02_Perceptron_MLP.ipynb) - Od perceptronu do MLP
 - [ ] [Lab03](Lab03/Lab03_Keras_klasyfikacja_regresja.ipynb) - Keras: klasyfikacja, regresja, regularyzacja
 - [ ] [Lab04](Lab04/Lab04_CNN_transfer_learning.ipynb) - CNN i transfer learning
